@@ -37,22 +37,21 @@ A time series plot shows *what happened and when*. A spectrum shows *which cycle
 
 ```
 ├── README.md
-├── Time_Series_Group_Work.ipynb   # full analysis
-└── SpectralAnalysis_Week12.pptx   # theory presentation
+├── co2_spectral_analysis_mauna_loa.ipynb   # full analysis
+├── requirements.txt
+└── SpectralAnalysis_presentation.pptx      # theory presentation
 ```
 
 ## How to run
 
-```bash
-pip install numpy pandas matplotlib scipy statsmodels scikit-learn
-jupyter notebook Time_Series_Group_Work.ipynb
-```
+pip install -r requirements.txt
+jupyter notebook co2_spectral_analysis_mauna_loa.ipynb
 
 The dataset ships with statsmodels, so nothing needs to be downloaded.
 
 ## Team and contributions
 
-Team of four:
+Team of five. Work was divided mainly for the presentation, and the analysis choices were discussed and agreed within the group.
 
-- **Hana Hailemariam Gashaw** and **<Teammate>**: full computational analysis (preprocessing, STL detrending, periodogram/PSD, dominant-frequency extraction, FFT reconstruction)
-- **<Teammate>**, **<Teammate>**: theory and presentation (time vs. frequency domain, periodogram vs. PSD, Daniell kernel smoothing, AR(1) parametric spectral estimation)
+- **Computational analysis:** Hana Hailemariam Gashaw and one teammate (preprocessing, STL detrending, periodogram/PSD, dominant-frequency extraction, FFT reconstruction)
+- **Theory and presentation:** three teammates (time vs. frequency domain, periodogram vs. PSD, Daniell kernel smoothing, AR(1) parametric spectral estimation)
